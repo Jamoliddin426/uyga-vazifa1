@@ -1,0 +1,25 @@
+*{
+    padding-bottom: 9px;
+}
+.margin{
+    background-color: rgba(139, 0, 0, 0.829);
+}
+h1{
+    text-align: center;
+}
+.Hammasi{
+    border: 5px solid red;
+    width: 500px;
+    background-color: black;
+    margin: 0 auto;
+    width: 700px;
+    padding: 20px;
+}
+.chisi{
+    padding:10px;
+    margin:10px;
+    background-color:aquamarine;
+}
+body{
+    background-color:darkcyan;
+}
